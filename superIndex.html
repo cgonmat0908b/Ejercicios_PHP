@@ -1,173 +1,125 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Indice completo de las relaciones de ejercicios php</title>
+    <title>Ejercicios PHP · Índice de relaciones</title>
 
     <!-- Enlace de la hoja de estilo de bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-        crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
-<body>
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
 
-    <div class="container">
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
+        <div class="container">
 
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="./superIndex.html">
+                <img src="./img/playamar.png" alt="IES Playamar" width="40" height="40" class="rounded-circle bg-white">
+                Ejercicios PHP
+            </a>
 
-                <a class="navbar-brand" href="#"><img src="./img/playamar.png" height="50px" width="50px"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" aria-disabled="true" href="./Relacion1/">Relacion1</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" aria-disabled="true" href="./Relacion2/">Relacion2</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" aria-disabled="true" href="./Relacion3/">Relacion3</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" aria-disabled="true" href="./Relacion4/">Relacion4</a>
-                        </li>
-
-                    </ul>
-
-                    <form class="d-flex" role="search">
-                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-                        <button class="btn btn-outline-success" type="submit">Search</button>
-                    </form>
-
-                </div>
-
-            </div>
-        </nav>
-
-        <div id="main">
-
-            <!-- Aquí van las cards -->
-            <div class="containter">
-
-                <div class="row">
-
-                    <div class="col-sm-12 col-md-6 col-xl-3">
-                        
-                        <div class="card m-4">
-
-                            <img src="https://fastly.picsum.photos/id/455/200/200.jpg?hmac=YZhCbBjCYF0ha5dR9ElToDVwWcw05w0e4pAv5S9nZYg" class="card-img-top rounded-circle" alt="...">
-
-                            <div class="card-body">
-                                <h5 class="card-title">Relación 1</h5>
-
-                                <p class="card-text">
-                                    Primera relación de ejercicios de PHP
-                                </p>
-                                
-                                <a href="./Relacion1/" class="btn btn-primary">Relación 1</a>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-sm-12 col-md-6 col-xl-3">
-                        
-                        <div class="card m-4">
-
-                            <img src="https://fastly.picsum.photos/id/772/200/200.jpg?hmac=9euSj4JHTPr7uT5QWVmeNJ8JaqAXY8XmJnYfr_DfBJc" class="card-img-top" alt="...">
-
-                            <div class="card-body">
-                                <h5 class="card-title">Relación 2</h5>
-
-                                <p class="card-text">
-                                    Primera relación de ejercicios de PHP
-                                </p>
-
-                                <a href="./Relacion2/" class="btn btn-primary">Relación 2</a>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-sm-12 col-md-6 col-xl-3">
-
-                        <div class="card m-4">
-
-                            <img src="https://fastly.picsum.photos/id/482/100/100.jpg?hmac=x1HfDMjbnqIWDzBeNLjbotI2y7fBYlQCq4Ddx36EEgk" class="card-img-top" alt="...">
-
-                            <div class="card-body">
-                                <h5 class="card-title">Card title</h5>
-
-                                <p class="card-text">
-                                    Some quick example text to build on the card title and make up the bulk of the card’s content.
-                                </p>
-
-                                <a href="#" class="btn btn-primary">Go somewhere</a>
-                            </div>
-
-                        </div>
-
-                    </div>
-                    
-                    <div class="col-sm-12 col-md-6 col-xl-3">
-
-                        <div class="card m-4">
-
-                            <img src="https://fastly.picsum.photos/id/251/100/100.jpg?hmac=NOivxNvPty1cMHaYpXgYdnRvOHA2B9ZIMo0fVZlcSRU" class="card-img-top" alt="...">
-
-                            <div class="card-body">
-                                <h5 class="card-title">Card title</h5>
-
-                                <p class="card-text">
-                                    Some quick example text to build on the card title and make up the bulk of the card’s content.
-                                </p>
-
-                                <a href="#" class="btn btn-primary">Go somewhere</a>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./superIndex.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Relacion1/index.php">Relación 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Relacion2/index.html">Relación 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./Relacion3/index.html">Relación 3</a></li>
+                </ul>
             </div>
 
         </div>
+    </nav>
 
-        <div id="footer" class="bg-secondary-subtle p-5">
+    <main class="flex-grow-1">
 
-            <p>Macarrones</p>
+        <!-- Cabecera -->
+        <header class="bg-white border-bottom">
+            <div class="container py-5">
+                <p class="text-primary fw-semibold mb-1">DWES · 2º Desarrollo de Aplicaciones Web</p>
+                <h1 class="display-5 fw-bold">Relaciones de ejercicios PHP</h1>
+                <p class="lead text-body-secondary col-lg-8 mb-0">
+                    Prácticas de Desarrollo Web en Entorno Servidor. Elige una relación para ver el índice de sus ejercicios.
+                </p>
+            </div>
+        </header>
 
+        <!-- Una card por cada relación -->
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-xl-4">
+                    <div class="card h-100 shadow-sm border-0 border-top border-4 border-primary">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="display-6 fw-bold text-primary">I</span>
+                                <span class="badge text-bg-primary rounded-pill">21 ejercicios</span>
+                            </div>
+                            <h2 class="h4 card-title">Ejercicios iniciales</h2>
+                            <p class="card-text text-body-secondary">
+                                Sintaxis básica, tipos de datos, superglobales, arrays, clases y estructuras de control
+                                con algoritmos clásicos.
+                            </p>
+                            <a href="./Relacion1/index.php" class="btn btn-primary mt-auto align-self-start">Ver relación 1</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4">
+                    <div class="card h-100 shadow-sm border-0 border-top border-4 border-success">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="display-6 fw-bold text-success">II</span>
+                                <span class="badge text-bg-success rounded-pill">20 ejercicios</span>
+                            </div>
+                            <h2 class="h4 card-title">Formularios, estilo y validación</h2>
+                            <p class="card-text text-body-secondary">
+                                Formularios con GET y POST, maquetación con Bootstrap 5 y validación con HTML y JavaScript.
+                            </p>
+                            <a href="./Relacion2/index.html" class="btn btn-success mt-auto align-self-start">Ver relación 2</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4">
+                    <div class="card h-100 shadow-sm border-0 border-top border-4 border-warning">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="display-6 fw-bold text-warning-emphasis">III</span>
+                                <span class="badge text-bg-warning rounded-pill">20 ejercicios</span>
+                            </div>
+                            <h2 class="h4 card-title">Funciones, recursividad y arrays</h2>
+                            <p class="card-text text-body-secondary">
+                                Funciones y librerías, recursividad, cadenas, funciones anónimas y callback, y seguridad
+                                en formularios.
+                            </p>
+                            <a href="./Relacion3/index.html" class="btn btn-warning mt-auto align-self-start">Ver relación 3</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
         </div>
 
-    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white-50 py-4 mt-auto">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <span>Desarrollo Web en Entorno Servidor · IES Playamar</span>
+            <span>Cristian González Mateo · 2º DAW</span>
+        </div>
+    </footer>
 
     <!-- Enlace códigos JS de bootstrap -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
 </body>
 

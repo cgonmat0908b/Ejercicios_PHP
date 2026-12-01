@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 7 · Notas de evaluaciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- MODELO 7: alumno + notas en una fila (muy parecido a lo que suele caer en examen) -->
+<body class="bg-secondary-subtle">
+
+    <div class="container col-md-6 bg-white p-4 mt-5 rounded shadow">
+
+        <h2 class="text-primary">Calificación final</h2>
+
+        <form action="procesar.php" method="post">
+
+
+            <!-- ===== CAMPO: Alumno =====
+                 PHP: $_POST["alumno"] -->
+            <div class="mb-3">
+                <label for="alumno" class="form-label">Alumno:</label>
+                <input type="text" id="alumno" name="alumno" class="form-control" required>
+            </div>
+
+
+            <!-- ===== CAMPOS: Notas (tres en la misma fila) =====
+                 row + col-4 -> tres columnas iguales (12 / 3 = 4)
+                 name="notas[primera]" -> PHP recibe $_POST["notas"] como ARRAY ASOCIATIVO:
+                 ["primera" => "7", "segunda" => "8", "tercera" => "6.5"] -->
+            <div class="row mb-3">
+
+                <div class="col-4">
+                    <label for="primera" class="form-label">1ª evaluación:</label>
+                    <input type="number" step="0.01" min="0" max="10" id="primera" name="notas[primera]" class="form-control" required>
+                </div>
+
+                <div class="col-4">
+                    <label for="segunda" class="form-label">2ª evaluación:</label>
+                    <input type="number" step="0.01" min="0" max="10" id="segunda" name="notas[segunda]" class="form-control" required>
+                </div>
+
+                <div class="col-4">
+                    <label for="tercera" class="form-label">3ª evaluación:</label>
+                    <input type="number" step="0.01" min="0" max="10" id="tercera" name="notas[tercera]" class="form-control" required>
+                </div>
+
+            </div>
+
+
+            <!-- ===== CAMPO: Faltas =====
+                 value="0" -> valor inicial
+                 PHP: $_POST["faltas"] -->
+            <div class="mb-3">
+                <label for="faltas" class="form-label">Faltas sin justificar:</label>
+                <input type="number" min="0" value="0" id="faltas" name="faltas" class="form-control">
+            </div>
+
+
+            <!-- ===== BOTÓN ===== -->
+            <button type="submit" class="btn btn-primary">Calcular</button>
+
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

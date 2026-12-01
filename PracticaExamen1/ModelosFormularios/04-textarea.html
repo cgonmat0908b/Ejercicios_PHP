@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 4 · Textarea</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- MODELO 4: texto largo (textarea) con opciones de formato -->
+<body class="bg-secondary-subtle">
+
+    <div class="container col-md-6 bg-white p-4 mt-5 rounded shadow">
+
+        <h2 class="text-primary">Analizar texto</h2>
+
+        <form action="procesar.php" method="post">
+
+
+            <!-- ===== CAMPO: Título (texto corto) =====
+                 PHP: $_POST["titulo"] -->
+            <div class="mb-3">
+                <label for="titulo" class="form-label">Título:</label>
+                <input type="text" id="titulo" name="titulo" class="form-control">
+            </div>
+
+
+            <!-- ===== CAMPO: Texto (TEXTAREA) =====
+                 rows="5" -> alto en líneas
+                 OJO: el textarea NO tiene atributo value; el texto inicial va entre <textarea> y </textarea>
+                 PHP: $_POST["texto"] (los saltos de línea llegan como "\n") -->
+            <div class="mb-3">
+                <label for="texto" class="form-label">Texto:</label>
+                <textarea id="texto" name="texto" rows="5" class="form-control" required></textarea>
+            </div>
+
+
+            <!-- ===== CAMPO: Formato (RADIO en línea) =====
+                 checked -> opción marcada por defecto
+                 PHP: $_POST["formato"] -->
+            <div class="mb-3">
+                <p class="mb-1">Mostrar en:</p>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" id="original" name="formato" value="original" class="form-check-input" checked>
+                    <label for="original" class="form-check-label">Original</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" id="mayus" name="formato" value="mayusculas" class="form-check-input">
+                    <label for="mayus" class="form-check-label">Mayúsculas</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" id="minus" name="formato" value="minusculas" class="form-check-input">
+                    <label for="minus" class="form-check-label">Minúsculas</label>
+                </div>
+            </div>
+
+
+            <!-- ===== BOTÓN =====
+                 w-100 -> ocupa todo el ancho -->
+            <button type="submit" class="btn btn-primary w-100">Analizar</button>
+
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

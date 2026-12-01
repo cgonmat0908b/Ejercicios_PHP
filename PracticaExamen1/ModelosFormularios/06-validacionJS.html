@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 6 · Validación con JavaScript</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- defer -> el script se ejecuta cuando el formulario ya está cargado -->
+    <script src="06-validacionJS.js" defer></script>
+</head>
+
+<!-- MODELO 6: formulario validado con JavaScript (ver 06-validacionJS.js) -->
+<body class="bg-secondary-subtle">
+
+    <div class="container col-md-5 bg-white p-4 mt-5 rounded shadow">
+
+        <h2 class="text-primary">Registro</h2>
+
+        <form action="procesar.php" method="post">
+
+
+            <!-- ===== CAMPO: Usuario =====
+                 Sin required: lo valida el JavaScript
+                 PHP: $_POST["usuario"] -->
+            <div class="mb-3">
+                <label for="usuario" class="form-label">Usuario:</label>
+                <input type="text" id="usuario" name="usuario" class="form-control">
+            </div>
+
+
+            <!-- ===== CAMPO: Email =====
+                 type="text" para que sea el JS quien compruebe el formato
+                 PHP: $_POST["correo"] -->
+            <div class="mb-3">
+                <label for="correo" class="form-label">Email:</label>
+                <input type="text" id="correo" name="correo" class="form-control">
+            </div>
+
+
+            <!-- ===== CAMPO: Edad =====
+                 PHP: $_POST["edad"] -->
+            <div class="mb-3">
+                <label for="edad" class="form-label">Edad:</label>
+                <input type="number" id="edad" name="edad" class="form-control">
+            </div>
+
+
+            <!-- ===== CAMPO: Condiciones (checkbox suelto) =====
+                 En JS se mira con .checked (true / false) -->
+            <div class="mb-3 form-check">
+                <input type="checkbox" id="condiciones" name="condiciones" value="si" class="form-check-input">
+                <label for="condiciones" class="form-check-label">Acepto las condiciones</label>
+            </div>
+
+
+            <!-- ===== BOTÓN ===== -->
+            <button type="submit" class="btn btn-primary w-100">Registrarme</button>
+
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

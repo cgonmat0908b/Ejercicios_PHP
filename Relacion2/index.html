@@ -1,46 +1,249 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>índice ejercicios relación 2</title>
+    <title>Relación 2 · Formularios, estilo y validación</title>
 
     <!-- Enlace de la hoja de estilo de bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-
 </head>
 
-<body>
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
 
-    <div class="container">
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
+        <div class="container">
 
-    <h2>Índice relación 2 Ejercicios PHP</h2>
+            <a class="navbar-brand d-flex align-items-center gap-2" href="../superIndex.html">
+                <img src="../img/playamar.png" alt="IES Playamar" width="40" height="40" class="rounded-circle bg-white">
+                Ejercicios PHP
+            </a>
 
-        <ol>
-            <li><a href ="./01formCalc.php" target="_blank">Calculadora con formulario de entrada</a></li>
-            <li><a href ="./02formCalc.php" target="_blank">Calculadora con formulario de entrada Bootstrap</a></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ol>
-    
-    </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../superIndex.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Relacion1/index.php">Relación 1</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="../Relacion2/index.html">Relación 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Relacion3/index.html">Relación 3</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5 flex-grow-1">
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-9">
+
+                <!-- Cabecera -->
+                <p class="text-primary fw-semibold mb-1">Relación II</p>
+                <h1 class="display-6 fw-bold">Formularios, estilo y validación</h1>
+                <p class="lead text-body-secondary mb-4">
+                    Formularios HTML, métodos GET y POST, Bootstrap 5 y validación de datos con HTML y JavaScript.
+                </p>
+
+                <!-- Listado de ejercicios -->
+                <div class="list-group shadow-sm">
+                    <a href="01formCalc.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">1</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Calculadora con formulario (GET y POST)</span>
+                            <small class="text-body-secondary">01formCalc.php</small>
+                        </span>
+                    </a>
+
+                    <a href="02indexBootStrap.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">2</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Índice de la relación 1 con Bootstrap</span>
+                            <small class="text-body-secondary">02indexBootStrap.php</small>
+                        </span>
+                    </a>
+
+                    <a href="03superIndex.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">3</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Super-index con navbar, cards y footer</span>
+                            <small class="text-body-secondary">03superIndex.html</small>
+                        </span>
+                    </a>
+
+                    <a href="04listaBootStrap.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">4</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Listas numeradas con Bootstrap</span>
+                            <small class="text-body-secondary">04listaBootStrap.php</small>
+                        </span>
+                    </a>
+
+                    <a href="05tablasBootStrap.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">5</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Tablas y components de Bootstrap</span>
+                            <small class="text-body-secondary">05tablasBootStrap.php</small>
+                        </span>
+                    </a>
+
+                    <a href="06tablasConDatos.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">6</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Tabla de datos de personas</span>
+                            <small class="text-body-secondary">06tablasConDatos.php</small>
+                        </span>
+                    </a>
+
+                    <a href="07form2Nums.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">7</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Formulario de dos números con Bootstrap</span>
+                            <small class="text-body-secondary">07form2Nums.php</small>
+                        </span>
+                    </a>
+
+                    <a href="08formCalcBootStrap.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">8</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Calculadora con Bootstrap y validación HTML</span>
+                            <small class="text-body-secondary">08formCalcBootStrap.php</small>
+                        </span>
+                    </a>
+
+                    <a href="09CalculadoraFuncional.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">9</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Calculadora con formulario y cálculo en el mismo archivo</span>
+                            <small class="text-body-secondary">09CalculadoraFuncional.php</small>
+                        </span>
+                    </a>
+
+                    <a href="10captacionCalculoSeparados/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">10</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Captación de datos y cálculo en archivos separados</span>
+                            <small class="text-body-secondary">10captacionCalculoSeparados/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="11calcularNotaBootStrap/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">11</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Nota final con Bootstrap y validación HTML</span>
+                            <small class="text-body-secondary">11calcularNotaBootStrap/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="12notasAsociativas/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">12</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Nota final con nombre, correo y cuatro evaluaciones</span>
+                            <small class="text-body-secondary">12notasAsociativas/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="13asociativasJS/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">13</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Nota final validada con JavaScript</span>
+                            <small class="text-body-secondary">13asociativasJS/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="14NotasProgressBar/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">14</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Calificación con barra de progreso</span>
+                            <small class="text-body-secondary">14NotasProgressBar/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="15factorialFormateado/index.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">15</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Factorial con formulario, cálculo y resultado en un archivo</span>
+                            <small class="text-body-secondary">15factorialFormateado/index.php</small>
+                        </span>
+                    </a>
+
+                    <a href="16primoYDivisoresFormateados/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">16</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Número primo o divisores (radio buttons)</span>
+                            <small class="text-body-secondary">16primoYDivisoresFormateados/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="17EuclidesFormateado/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">17</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Cociente, resto y MCD por Euclides (checkboxes)</span>
+                            <small class="text-body-secondary">17EuclidesFormateado/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="18DecimalABinario/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">18</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Conversión de decimal a binario</span>
+                            <small class="text-body-secondary">18DecimalABinario/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="19ConversionDecimalABases/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">19</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Conversión a binario, octal o hexadecimal con select y match</span>
+                            <small class="text-body-secondary">19ConversionDecimalABases/index.html</small>
+                        </span>
+                    </a>
+
+                    <div class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">20</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Select con opción «Selecciona operación»</span>
+                            <span class="d-flex flex-wrap gap-2 mt-2">
+                                <a href="20SelectConOpcionInicial/index.html" class="btn btn-sm btn-outline-primary">Conversor de bases</a>
+                                <a href="20SelectConOpcionInicial/calculadora/index.html" class="btn btn-sm btn-outline-primary">Calculadora</a>
+                            </span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Material complementario -->
+                <h2 class="h5 mt-5 mb-3">Material complementario</h2>
+                <div class="list-group shadow-sm">
+                    <a href="formulario.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-secondary rounded-pill">+</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Formulario de referencia (plantilla Bootstrap)</span>
+                            <small class="text-body-secondary">formulario.html</small>
+                        </span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white-50 py-4 mt-auto">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <span>Desarrollo Web en Entorno Servidor · IES Playamar</span>
+            <span>Cristian González Mateo · 2º DAW</span>
+        </div>
+    </footer>
+
+    <!-- Enlace códigos JS de bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
 </body>
 
 </html>

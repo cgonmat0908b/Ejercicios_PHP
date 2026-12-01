@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 3 · Radio, checkbox y select</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- MODELO 3: radio (se elige UNA opción), checkbox (se eligen VARIAS) y select -->
+<body class="bg-secondary-subtle">
+
+    <div class="container col-md-5 bg-white p-4 mt-5 rounded shadow">
+
+        <h2 class="text-primary">Opciones</h2>
+
+        <form action="procesar.php" method="post">
+
+
+            <!-- ===== CAMPO: Número =====
+                 min="1" -> como mínimo 1
+                 PHP: $_POST["numero"] -->
+            <div class="mb-3">
+                <label for="numero" class="form-label">Número:</label>
+                <input type="number" id="numero" name="numero" class="form-control" min="1" required>
+            </div>
+
+
+            <!-- ===== CAMPO: Operación (RADIO) =====
+                 Todos los radio tienen el MISMO name -> solo se puede marcar uno
+                 Con required en uno de ellos ya es obligatorio elegir
+                 form-check -> div de cada opción · form-check-input -> el radio · form-check-label -> su texto
+                 PHP: $_POST["operacion"] vale "primo" o "divisores" (el value del marcado) -->
+            <div class="mb-3">
+                <p class="mb-1">¿Qué quieres calcular?</p>
+
+                <div class="form-check">
+                    <input type="radio" id="primo" name="operacion" value="primo" class="form-check-input" required>
+                    <label for="primo" class="form-check-label">¿Es primo?</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" id="divisores" name="operacion" value="divisores" class="form-check-input">
+                    <label for="divisores" class="form-check-label">Divisores</label>
+                </div>
+            </div>
+
+
+            <!-- ===== CAMPO: Extras (CHECKBOX múltiples) =====
+                 name="extras[]" con corchetes -> PHP recibe un ARRAY con los marcados, ej.: ["cociente", "resto"]
+                 OJO: si no se marca ninguno, $_POST["extras"] NO existe (comprobar con isset)
+                 form-check-inline -> las opciones en la misma línea -->
+            <div class="mb-3">
+                <p class="mb-1">Mostrar también:</p>
+
+                <div class="form-check form-check-inline">
+                    <input type="checkbox" id="cociente" name="extras[]" value="cociente" class="form-check-input">
+                    <label for="cociente" class="form-check-label">Cociente</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input type="checkbox" id="resto" name="extras[]" value="resto" class="form-check-input">
+                    <label for="resto" class="form-check-label">Resto</label>
+                </div>
+            </div>
+
+
+            <!-- ===== CAMPO: Aceptar condiciones (CHECKBOX suelto) =====
+                 Sin corchetes. Si está marcado PHP recibe $_POST["condiciones"] = "si"; si no, no existe
+                 form-switch -> se ve como un interruptor -->
+            <div class="mb-3 form-check form-switch">
+                <input type="checkbox" id="condiciones" name="condiciones" value="si" class="form-check-input">
+                <label for="condiciones" class="form-check-label">Acepto las condiciones</label>
+            </div>
+
+
+            <!-- ===== CAMPO: Base (SELECT con opción "Selecciona") =====
+                 value="" + required -> obliga a elegir una opción de verdad
+                 PHP: $_POST["base"] vale "2", "8" o "16" (siempre texto) -->
+            <div class="mb-3">
+                <label for="base" class="form-label">Convertir a:</label>
+                <select id="base" name="base" class="form-select" required>
+                    <option value="">Selecciona una base</option>
+                    <option value="2">Binario</option>
+                    <option value="8">Octal</option>
+                    <option value="16">Hexadecimal</option>
+                </select>
+            </div>
+
+
+            <!-- ===== BOTÓN ===== -->
+            <button type="submit" class="btn btn-success">Calcular</button>
+
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

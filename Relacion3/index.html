@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relación 3 · Funciones, recursividad y arrays</title>
+
+    <!-- Enlace de la hoja de estilo de bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="../superIndex.html">
+                <img src="../img/playamar.png" alt="IES Playamar" width="40" height="40" class="rounded-circle bg-white">
+                Ejercicios PHP
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../superIndex.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Relacion1/index.php">Relación 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../Relacion2/index.html">Relación 2</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="../Relacion3/index.html">Relación 3</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5 flex-grow-1">
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-9">
+
+                <!-- Cabecera -->
+                <p class="text-primary fw-semibold mb-1">Relación III</p>
+                <h1 class="display-6 fw-bold">Funciones, recursividad y arrays</h1>
+                <p class="lead text-body-secondary mb-4">
+                    Funciones propias y librerías, recursividad, cadenas, funciones anónimas, flecha y callback, y seguridad en formularios.
+                </p>
+
+                <!-- Listado de ejercicios -->
+                <div class="list-group shadow-sm">
+                    <a href="01funcionEsPrimo.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">1</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Función esPrimo y primos hasta un número</span>
+                            <small class="text-body-secondary">01funcionEsPrimo.php</small>
+                        </span>
+                    </a>
+
+                    <a href="02funcionFactRecursiva.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">2</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Factorial con función y con recursividad</span>
+                            <small class="text-body-secondary">02funcionFactRecursiva.php</small>
+                        </span>
+                    </a>
+
+                    <a href="03euclidesRecursivo.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">3</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">MCD y división por Euclides con funciones recursivas</span>
+                            <small class="text-body-secondary">03euclidesRecursivo.php</small>
+                        </span>
+                    </a>
+
+                    <a href="04relacion3.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">4</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Librería relacion3.php (incluida desde el ejercicio 1)</span>
+                            <small class="text-body-secondary">04relacion3.php</small>
+                        </span>
+                    </a>
+
+                    <a href="05asociativasJS/index.html" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">5</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Validación JS de email, DNI, NIE y TIE</span>
+                            <small class="text-body-secondary">05asociativasJS/index.html</small>
+                        </span>
+                    </a>
+
+                    <a href="06lanzamientoDato.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">6</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Simulación de un dado equiprobable y otro trucado</span>
+                            <small class="text-body-secondary">06lanzamientoDato.php</small>
+                        </span>
+                    </a>
+
+                    <a href="07fechas.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">7</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Funciones de fecha y hora en español</span>
+                            <small class="text-body-secondary">07fechas.php</small>
+                        </span>
+                    </a>
+
+                    <div class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">8</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Texto en mayúsculas y/o minúsculas</span>
+                            <span class="d-flex flex-wrap gap-2 mt-2">
+                                <a href="08textoMayusMinus/mayusMinus/mayusMinus.php" class="btn btn-sm btn-outline-primary">Mayúsculas y/o minúsculas</a>
+                                <a href="08textoMayusMinus/mayusMinusValidacion/index.html" class="btn btn-sm btn-outline-primary">Disyunción validada con JS</a>
+                            </span>
+                        </span>
+                    </div>
+
+                    <a href="09palabraMasLarga.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">9</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Palabra más larga de un texto</span>
+                            <small class="text-body-secondary">09palabraMasLarga.php</small>
+                        </span>
+                    </a>
+
+                    <a href="10fraseInversa.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">10</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Palabras de un texto en orden inverso</span>
+                            <small class="text-body-secondary">10fraseInversa.php</small>
+                        </span>
+                    </a>
+
+                    <a href="11funcioneSwap/11funcionesSwap.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">11</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Función swap e inversión de un array</span>
+                            <small class="text-body-secondary">11funcioneSwap/11funcionesSwap.php</small>
+                        </span>
+                    </a>
+
+                    <a href="12algoritmoBurbujas.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">12</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Ordenación por burbuja con paso por referencia</span>
+                            <small class="text-body-secondary">12algoritmoBurbujas.php</small>
+                        </span>
+                    </a>
+
+                    <a href="13strMetodos.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">13</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Funciones de cadenas en alerts de Bootstrap</span>
+                            <small class="text-body-secondary">13strMetodos.php</small>
+                        </span>
+                    </a>
+
+                    <a href="14funcionesAnonimas.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">14</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Funciones anónimas: circunferencia, círculo y esfera</span>
+                            <small class="text-body-secondary">14funcionesAnonimas.php</small>
+                        </span>
+                    </a>
+
+                    <a href="15funcionFlecha.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">15</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Funciones flecha y comparación switch / match</span>
+                            <small class="text-body-secondary">15funcionFlecha.php</small>
+                        </span>
+                    </a>
+
+                    <a href="16funcionesCallback.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">16</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Funciones callback para arrays</span>
+                            <small class="text-body-secondary">16funcionesCallback.php</small>
+                        </span>
+                    </a>
+
+                    <a href="17funcionesCallback2.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">17</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Más funciones para arrays</span>
+                            <small class="text-body-secondary">17funcionesCallback2.php</small>
+                        </span>
+                    </a>
+
+                    <a href="18cartaPlatos.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">18</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Generador de menús sugerencia</span>
+                            <small class="text-body-secondary">18cartaPlatos.php</small>
+                        </span>
+                    </a>
+
+                    <a href="19cartaPlatosImagen.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">19</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Menús con probabilidad ponderada e imagen</span>
+                            <small class="text-body-secondary">19cartaPlatosImagen.php</small>
+                        </span>
+                    </a>
+
+                    <a href="20validacionServidor/index.php" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                        <span class="badge text-bg-primary rounded-pill">20</span>
+                        <span class="flex-grow-1">
+                            <span class="d-block fw-semibold">Validación y saneado de datos en el servidor</span>
+                            <small class="text-body-secondary">20validacionServidor/index.php</small>
+                        </span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white-50 py-4 mt-auto">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <span>Desarrollo Web en Entorno Servidor · IES Playamar</span>
+            <span>Cristian González Mateo · 2º DAW</span>
+        </div>
+    </footer>
+
+    <!-- Enlace códigos JS de bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+
+</html>

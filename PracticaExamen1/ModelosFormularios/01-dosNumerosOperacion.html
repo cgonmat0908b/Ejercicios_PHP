@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 1 · Dos números y operación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- MODELO 1: calculadora (dos números + select de operación) -->
+<body class="bg-secondary-subtle">
+
+    <!-- container: centra el contenido · col-md-5: ancho del formulario en pantallas medianas -->
+    <div class="container col-md-5 bg-white p-4 mt-5 rounded shadow">
+
+        <h2 class="text-primary">Calculadora</h2>
+
+        <!-- action: archivo que recibe los datos · method="post": los datos van en $_POST -->
+        <form action="procesar.php" method="post">
+
+
+            <!-- ===== CAMPO: Número 1 =====
+                 type="number"  -> solo deja escribir números
+                 step="any"     -> admite decimales (sin step solo enteros)
+                 required       -> no deja enviar si está vacío
+                 PHP lo recibe en $_POST["num1"] -->
+            <div class="mb-3">
+                <label for="num1" class="form-label">Número 1:</label>
+                <input type="number" step="any" id="num1" name="num1" class="form-control" required>
+            </div>
+
+
+            <!-- ===== CAMPO: Número 2 =====
+                 Igual que el anterior. PHP lo recibe en $_POST["num2"] -->
+            <div class="mb-3">
+                <label for="num2" class="form-label">Número 2:</label>
+                <input type="number" step="any" id="num2" name="num2" class="form-control" required>
+            </div>
+
+
+            <!-- ===== CAMPO: Operación (select) =====
+                 El select lleva form-select (NO form-control)
+                 La primera opción tiene value="" y required -> obliga a elegir una operación
+                 PHP recibe el value de la opción elegida en $_POST["operacion"] -->
+            <div class="mb-3">
+                <label for="operacion" class="form-label">Operación:</label>
+                <select id="operacion" name="operacion" class="form-select" required>
+                    <option value="">Selecciona operación</option>
+                    <option value="+">Suma</option>
+                    <option value="-">Resta</option>
+                    <option value="*">Multiplicación</option>
+                    <option value="/">División</option>
+                </select>
+            </div>
+
+
+            <!-- ===== BOTÓN =====
+                 type="submit" envía el formulario · btn btn-success: botón verde -->
+            <button type="submit" class="btn btn-success">Calcular</button>
+
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
