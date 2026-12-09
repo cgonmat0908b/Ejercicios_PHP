@@ -416,8 +416,7 @@ function invertirArray(array &$array): void
  * OJO: con strings compara por código de carácter: "Álvarez" quedaría después de "Ruíz".
  * Para ordenar bien palabras con tilde haría falta quitarlas antes de comparar.
  */
-function burbuja(array &$array): void
-{
+function burbuja(array &$array): void{
     $n = count($array);
     for ($i = 0; $i < $n - 1; $i++) {
         for ($j = 0; $j < $n - 1 - $i; $j++) {      // cada pasada deja el mayor al final

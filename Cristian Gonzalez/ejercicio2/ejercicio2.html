@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <form action="./ejercicio2.php" method="post">
+        <label for="codOp">Código de operación:</label>
+        <input type="text" name="codOp" id="codOp" required><br>
+    
+        <label for="num">Número entero positivo:</label>
+        <input type="number" min="1" max="20" step="1" name="num" id="num" required><br>
+    
+        <label for="operaciones">Selecciona la operación</label>
+        <select name="operaciones" id="operaciones" required>
+            <option value="0">No válido</option>
+            <option value="1">Suma n primeros pares</option>
+            <option value="2">Potencia 2^N recursivo</option>
+            <option value="3">Es primo?</option>
+        </select><br><br>
+    
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+
+</html>
