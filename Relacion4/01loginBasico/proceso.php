@@ -1,7 +1,6 @@
-    <?php  
-    
-        // Inicio de sesion
-        session_start();
+<?php  
+    // Inicio de sesion
+    session_start();
 
         // Validación del método y datos enviados con valores
         if ($_SERVER["REQUEST_METHOD"] == "POST"){
@@ -13,7 +12,8 @@
                     setcookie("id_usuario",$id, time() + 30, "/");
                     $_SESSION["id_usuario"] = $_POST["id"];
                 }else{
-                    echo "Error, datos invalidos.";
+                    $_SESSION['errorLogin'] = true;
+                    header("Location: login.php");
                     exit;
                 }
             }
@@ -29,18 +29,17 @@
         $cuki = $_COOKIE["id_usuario"] ?? "cookie no disponible";
 
         function comprobarCredenciales($id,$pass){
-                    $idCorrecto = "ABCD";
-                    $passCorrecta = "ABCD";
+            $idCorrecto = "ABCD";
+            $passCorrecta = "ABCD";
 
-                    $login = true;
+            $login = true;
 
-                    if($id !== $idCorrecto || $pass !== $passCorrecta){
-                        $login = false;
-                    }
+            if($id !== $idCorrecto || $pass !== $passCorrecta){
+                $login = false;
+            }
 
-                    return $login;
-                }
-
+            return $login;
+        }
     ?>
 
 
