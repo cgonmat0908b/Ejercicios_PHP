@@ -29,6 +29,8 @@
                 break;
             case 7:
                 session_destroy();
+                $_SESSION["a"] = 0;
+                $_SESSION["b"] = 0;
                 header("Refresh: 0");
                 exit;
         }
